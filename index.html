@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+
+    <div class="container">
+        <div class="top-row">
+            <div class="header-box">
+                <h2>Task Management</h2>
+                <p class="subtitle">Add your tasks quickly and keep the flow moving.</p>
+            </div>
+            <button id="themeToggle" class="theme-toggle" type="button">Switch to Light</button>
+        </div>
+
+        <form id="taskForm">
+            <div class="form-group">
+                <label for="taskId">task Id:</label>
+                <input type="text" id="taskId" required placeholder="e.g., TSK-101">
+            </div>
+
+            <div class="form-group">
+                <label for="employeeName">Employee name:</label>
+                <input type="text" id="employeeName" required placeholder="Enter name">
+            </div>
+
+            <div class="form-group">
+                <label for="taskTitle">task title:</label>
+                <select id="taskTitle" required>
+                    <option value="" disabled selected>select ⌵</option>
+                    <option value="task1">task1</option>
+                    <option value="task2">task2</option>
+                    <option value="task3">task3</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="completed">Completed:</label>
+                <select id="completed" required>
+                    <option value="" disabled selected>select ⌵</option>
+                    <option value="true">true</option>
+                    <option value="false">false</option>
+                </select>
+            </div>
+
+            <div class="btn-container">
+                <button type="submit" class="submit-btn">Submit</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
